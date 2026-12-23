@@ -193,7 +193,7 @@ footer { background-color: var(--dark); }
 }
 
 .card h3 { color: var(--primary); margin-top: 0; }
-.card:hover { background-color: #fbeef1; }
+a.card:hover { background-color: #fbeef1; }
 
 /* ===== Interests ===== */
 .card .interest-photo {
